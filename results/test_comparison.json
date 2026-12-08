@@ -1,0 +1,26 @@
+{
+  "Recall@5": {
+    "tiger": 0.06468716861081654,
+    "bert4rec": 0.036055143160127257,
+    "difference": 0.028632025450689283,
+    "comparison": "greater"
+  },
+  "NDCG@5": {
+    "tiger": 0.03975531459680109,
+    "bert4rec": 0.021411192697005674,
+    "difference": 0.018344121899795413,
+    "comparison": "greater"
+  },
+  "Recall@10": {
+    "tiger": 0.09968186638388123,
+    "bert4rec": 0.0689289501590668,
+    "difference": 0.030752916224814422,
+    "comparison": "greater"
+  },
+  "NDCG@10": {
+    "tiger": 0.05073237901887054,
+    "bert4rec": 0.03192220535018466,
+    "difference": 0.018810173668685877,
+    "comparison": "greater"
+  }
+}

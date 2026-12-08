@@ -1,0 +1,83 @@
+{
+  "criterion": "max val NDCG@10, then Recall@10, then fewer epochs",
+  "results": [
+    {
+      "epochs": 5,
+      "metrics": {
+        "Recall@5": 0.02545068928950159,
+        "NDCG@5": 0.01517611615840771,
+        "Recall@10": 0.05726405090137858,
+        "NDCG@10": 0.025508302008511553
+      },
+      "training_seconds": 26.2478799169985,
+      "evaluation_seconds": 1.7075735420003184,
+      "checkpoint": "artifacts/epochs_e5.pt",
+      "checkpoint_sha256": "d3924529b9bbef74eed6571dcfd4b60b01a1d4755f6e09e4649769ab65d097d7"
+    },
+    {
+      "epochs": 10,
+      "metrics": {
+        "Recall@5": 0.04559915164369035,
+        "NDCG@5": 0.02796298589160761,
+        "Recall@10": 0.0816542948038176,
+        "NDCG@10": 0.039626876540225064
+      },
+      "training_seconds": 51.90075308399901,
+      "evaluation_seconds": 1.7330042499997944,
+      "checkpoint": "artifacts/epochs_e10.pt",
+      "checkpoint_sha256": "c3548517f73e205997084f66780b7159ebc017a9c9ce17a41fea748975ec3756"
+    },
+    {
+      "epochs": 20,
+      "metrics": {
+        "Recall@5": 0.05408271474019088,
+        "NDCG@5": 0.03357872709198194,
+        "Recall@10": 0.088016967126193,
+        "NDCG@10": 0.04439427466043318
+      },
+      "training_seconds": 103.01364383399778,
+      "evaluation_seconds": 1.756350375002512,
+      "checkpoint": "artifacts/epochs_e20.pt",
+      "checkpoint_sha256": "ebc1f2185fa4a1b5eb758b4da9d5197a0b9c3adef461436ab9d39f7bfecc3b47"
+    },
+    {
+      "epochs": 30,
+      "metrics": {
+        "Recall@5": 0.05938494167550371,
+        "NDCG@5": 0.035923195093396476,
+        "Recall@10": 0.09968186638388123,
+        "NDCG@10": 0.048900947788927715
+      },
+      "training_seconds": 154.2790715839983,
+      "evaluation_seconds": 1.7095814579988655,
+      "checkpoint": "artifacts/epochs_e30.pt",
+      "checkpoint_sha256": "8c774cbed59202814dd296b902ed0d1490da3ee7d53bcbf644aeab177a57895b"
+    },
+    {
+      "epochs": 40,
+      "metrics": {
+        "Recall@5": 0.061505832449628844,
+        "NDCG@5": 0.03848574244281825,
+        "Recall@10": 0.11452810180275716,
+        "NDCG@10": 0.055704689144185374
+      },
+      "training_seconds": 205.59014583399767,
+      "evaluation_seconds": 1.666379500002222,
+      "checkpoint": "artifacts/epochs_e40.pt",
+      "checkpoint_sha256": "fb21c70d9f6518e076fe9ada557018b82806552a7263113a1b030349e2e779cb"
+    }
+  ],
+  "selected": {
+    "epochs": 40,
+    "metrics": {
+      "Recall@5": 0.061505832449628844,
+      "NDCG@5": 0.03848574244281825,
+      "Recall@10": 0.11452810180275716,
+      "NDCG@10": 0.055704689144185374
+    },
+    "training_seconds": 205.59014583399767,
+    "evaluation_seconds": 1.666379500002222,
+    "checkpoint": "artifacts/epochs_e40.pt",
+    "checkpoint_sha256": "fb21c70d9f6518e076fe9ada557018b82806552a7263113a1b030349e2e779cb"
+  }
+}

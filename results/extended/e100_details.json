@@ -1,0 +1,95 @@
+{
+  "epochs": 100,
+  "metrics": {
+    "Recall@5": 0.05938494167550371,
+    "NDCG@5": 0.039700084793060184,
+    "Recall@10": 0.1007423117709438,
+    "NDCG@10": 0.05294714998331437
+  },
+  "training_seconds": 526.9233772080042,
+  "evaluation_seconds": 2.945335417000024,
+  "checkpoint": "artifacts/extended_e100.pt",
+  "checkpoint_sha256": "65d281de55afa573185a17bc9803d992df8ec68cb21b8d1b738fe9233d136cad",
+  "config": {
+    "hidden": 96,
+    "heads": 4,
+    "layers": 2,
+    "decoder_layers": 1,
+    "dropout": 0.2,
+    "max_history": 128,
+    "train_stride": 64,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.0,
+    "latent_dim": 32,
+    "levels": 2,
+    "entries": 16,
+    "tokenizer_epochs": 100,
+    "beam_size": 40,
+    "threads": 2
+  },
+  "seed": 42,
+  "python": "3.11.15",
+  "pytorch": "2.7.1",
+  "device": "cpu",
+  "command": [
+    ".venv/bin/python",
+    "experiment.py",
+    "--epochs",
+    "40",
+    "60",
+    "80",
+    "100",
+    "--name",
+    "extended"
+  ],
+  "tokenizer_diagnostics": {
+    "levels": 2,
+    "entries": 16,
+    "used_entries": [
+      16,
+      16
+    ],
+    "catalog_size": 1682,
+    "unique_base_codes": 246,
+    "collision_fraction": 0.9916765755053508,
+    "colliding_items": 1668,
+    "largest_collision_group": 32,
+    "reconstruction_mse": 0.07083243131637573,
+    "quantization_loss": 0.16180795431137085,
+    "seed": 42,
+    "latent_dim": 32,
+    "warmup_epochs": 40,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "warmup_learning_rate": 0.003,
+    "commitment_weight": 0.25
+  },
+  "input_sha256": {
+    "catalog.json": "1643bca5b6277e822100ddbf9950e69ca393559d72888119105a20f398e784ac",
+    "train.json": "f6afd71ddceb8df178593db6182aa70cbf93590b784a7e2e986e87cb15594438",
+    "val.json": "38539b7f19804b44e9b126a1f8426fd64cbfe4641fb23dc868870ae51e0ceb3d"
+  },
+  "source_sha256": {
+    "submission.py": "af59f0c2be658050df932920bcbb7a4f8e7509db7639b36df1a2452c11a519e6",
+    "tiger_model.py": "a2c6fcf061d7f2c9e1bc4ffdb85e46fa760e3a1a259e20010160cc69b276a0b2",
+    "tiger_search.py": "d39e3d02f4c5c2c2f16ae75661df827b52f2ae3bb5e66e67e2f1edb8a2b1cbe1",
+    "tiger_tokenizer.py": "e41ee0de73786af7c57f2e64337b09ec9ffdad18f55dff9f3749451239dfd29b"
+  },
+  "training_summary": {
+    "epochs": 100,
+    "first_epoch": {
+      "epoch": 1,
+      "loss": 2.441350435828116,
+      "examples": 97171,
+      "seconds": 5.11315283300064
+    },
+    "last_epoch": {
+      "epoch": 100,
+      "loss": 1.9601249514582904,
+      "examples": 97171,
+      "seconds": 7.07081058300173
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "history_length": 270,
+  "history_last10_item_ids": [
+    18,
+    270,
+    209,
+    32,
+    189,
+    242,
+    111,
+    171,
+    5,
+    256
+  ],
+  "target_item_id": 74,
+  "target_code": [
+    9,
+    7,
+    0
+  ],
+  "tiger": {
+    "top10_item_ids": [
+      174,
+      172,
+      195,
+      96,
+      204,
+      357,
+      144,
+      176,
+      191,
+      238
+    ],
+    "rank_in_top10": null,
+    "final_rank_in_beam": null,
+    "last_surviving_step": 1,
+    "first_pruned_step": 2,
+    "trace": [
+      {
+        "step": 1,
+        "target_prefix": [
+          9
+        ],
+        "target_alive": true,
+        "rank_in_beam": 2,
+        "score": -2.4247002601623535,
+        "candidate_count": 16,
+        "retained_prefix_count": 16
+      },
+      {
+        "step": 2,
+        "target_prefix": [
+          9,
+          7
+        ],
+        "target_alive": false,
+        "rank_in_beam": null,
+        "score": null,
+        "candidate_count": 246,
+        "retained_prefix_count": 40
+      },
+      {
+        "step": 3,
+        "target_prefix": [
+          9,
+          7,
+          0
+        ],
+        "target_alive": false,
+        "rank_in_beam": null,
+        "score": null,
+        "candidate_count": 382,
+        "retained_prefix_count": 40
+      }
+    ],
+    "outcome": "pruned_before_complete_code",
+    "explanation": "Префикс цели отброшен на шаге 2; после отсечения он не может вернуться в луч и попасть в выдачу."
+  },
+  "bert4rec": {
+    "top10_item_ids": [
+      582,
+      70,
+      509,
+      59,
+      198,
+      60,
+      529,
+      52,
+      171,
+      100
+    ],
+    "rank_in_top10": null
+  },
+  "reproducibility": {
+    "split": "val",
+    "query_index": 0,
+    "query_index_base": 0,
+    "query_selection": "fixed index; no search by model outcome",
+    "checkpoint": "artifacts/tiger.pt",
+    "checkpoint_sha256": "27a25ee6774304b5c42d14a86c17dc7a737bbdf17b818ac08286dc2e8087ab38",
+    "bert4rec_checkpoint_sha256": "242c26347f2866bf28e5fe7374e6c5068e48f68963e3a44cb1e0c26135301e29",
+    "seed": 42,
+    "epochs": 80,
+    "stored_beam_size": 40,
+    "beam_size_override": null,
+    "beam_size": 40,
+    "effective_beam_size": 40,
+    "config": {
+      "hidden": 96,
+      "heads": 4,
+      "layers": 2,
+      "decoder_layers": 1,
+      "dropout": 0.2,
+      "max_history": 128,
+      "train_stride": 64,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.0,
+      "latent_dim": 32,
+      "levels": 2,
+      "entries": 16,
+      "tokenizer_epochs": 100,
+      "beam_size": 40,
+      "threads": 2
+    },
+    "python": "3.11.15",
+    "pytorch": "2.7.1",
+    "device": "cpu",
+    "command": [
+      ".venv/bin/python",
+      "diagnose.py",
+      "--checkpoint",
+      "artifacts/tiger.pt",
+      "--split",
+      "val",
+      "--query-index",
+      "0",
+      "--output",
+      "results/query.json"
+    ],
+    "input_sha256": {
+      "catalog.json": "1643bca5b6277e822100ddbf9950e69ca393559d72888119105a20f398e784ac",
+      "train.json": "f6afd71ddceb8df178593db6182aa70cbf93590b784a7e2e986e87cb15594438",
+      "val.json": "38539b7f19804b44e9b126a1f8426fd64cbfe4641fb23dc868870ae51e0ceb3d"
+    },
+    "source_sha256": {
+      "diagnose.py": "24e1aad0fd63edd62dbe7a582ba094d590a83c525297a31b2b61ed0b8396b31a",
+      "run.py": "e40c93dd4d5158699ad18d0d4d77e3e11d110b133c4f8a1e5be01113e2395a83",
+      "submission.py": "af59f0c2be658050df932920bcbb7a4f8e7509db7639b36df1a2452c11a519e6",
+      "tiger_model.py": "a2c6fcf061d7f2c9e1bc4ffdb85e46fa760e3a1a259e20010160cc69b276a0b2",
+      "tiger_tokenizer.py": "e41ee0de73786af7c57f2e64337b09ec9ffdad18f55dff9f3749451239dfd29b",
+      "tiger_search.py": "d39e3d02f4c5c2c2f16ae75661df827b52f2ae3bb5e66e67e2f1edb8a2b1cbe1",
+      "seq_baselines.py": "0be504aa4e703ffc9d33ac2e478e6bf4529bdd461a4201edd2393c0dec804e11"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "model": "bert4rec",
+  "seed": null,
+  "epochs": null,
+  "loaded_checkpoint": null,
+  "config": {
+    "width": 64,
+    "length": 50,
+    "heads": 2,
+    "layers": 2,
+    "dropout": 0.2
+  },
+  "device": "cpu",
+  "python": "3.11.15",
+  "pytorch": "2.7.1",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "thread_settings": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "command": [
+    ".venv/bin/python",
+    "run.py",
+    "--model",
+    "bert4rec",
+    "--split",
+    "test",
+    "--output",
+    "results/bert4rec_test.json",
+    "--details-output",
+    "results/bert4rec_test_details.json"
+  ],
+  "catalog_size": 1682,
+  "train_users": 943,
+  "train_events": 98114,
+  "train_nonempty_prefixes": 97171,
+  "query_counts": {
+    "test": 943
+  },
+  "training_seconds": null,
+  "checkpoint_loading_seconds": 0.006007207997754449,
+  "checkpoint_saving_seconds": null,
+  "evaluation_seconds": {
+    "test": 0.3594553340008133
+  },
+  "metrics": {
+    "test": {
+      "Recall@5": 0.036055143160127257,
+      "NDCG@5": 0.021411192697005674,
+      "Recall@10": 0.0689289501590668,
+      "NDCG@10": 0.03192220535018466
+    }
+  },
+  "tokenizer_diagnostics": null,
+  "training_log": null,
+  "sha256": {
+    "data/catalog.json": "1643bca5b6277e822100ddbf9950e69ca393559d72888119105a20f398e784ac",
+    "data/train.json": "f6afd71ddceb8df178593db6182aa70cbf93590b784a7e2e986e87cb15594438",
+    "data/test.json": "686819f57944370bf0b287382e502251d98133b141116c1429d1ccce94679c32",
+    "run.py": "e40c93dd4d5158699ad18d0d4d77e3e11d110b133c4f8a1e5be01113e2395a83",
+    "seq_baselines.py": "0be504aa4e703ffc9d33ac2e478e6bf4529bdd461a4201edd2393c0dec804e11",
+    "checkpoints/bert4rec.pt": "242c26347f2866bf28e5fe7374e6c5068e48f68963e3a44cb1e0c26135301e29"
+  }
+}

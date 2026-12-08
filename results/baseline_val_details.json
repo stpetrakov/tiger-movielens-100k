@@ -1,0 +1,56 @@
+{
+  "model": "baseline",
+  "seed": null,
+  "epochs": null,
+  "loaded_checkpoint": null,
+  "config": {},
+  "device": "cpu",
+  "python": "3.11.15",
+  "pytorch": "2.7.1",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "thread_settings": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "command": [
+    ".venv/bin/python",
+    "run.py",
+    "--model",
+    "baseline",
+    "--split",
+    "val",
+    "--output",
+    "results/baseline_val.json",
+    "--details-output",
+    "results/baseline_val_details.json"
+  ],
+  "catalog_size": 1682,
+  "train_users": 943,
+  "train_events": 98114,
+  "train_nonempty_prefixes": 97171,
+  "query_counts": {
+    "val": 943
+  },
+  "training_seconds": 0.003429583000979619,
+  "checkpoint_loading_seconds": null,
+  "checkpoint_saving_seconds": null,
+  "evaluation_seconds": {
+    "val": 0.0008766669998294674
+  },
+  "metrics": {
+    "val": {
+      "Recall@5": 0.016967126193001062,
+      "NDCG@5": 0.010726930533412454,
+      "Recall@10": 0.033934252386002124,
+      "NDCG@10": 0.016352137009861396
+    }
+  },
+  "tokenizer_diagnostics": null,
+  "training_log": null,
+  "sha256": {
+    "data/catalog.json": "1643bca5b6277e822100ddbf9950e69ca393559d72888119105a20f398e784ac",
+    "data/train.json": "f6afd71ddceb8df178593db6182aa70cbf93590b784a7e2e986e87cb15594438",
+    "data/val.json": "38539b7f19804b44e9b126a1f8426fd64cbfe4641fb23dc868870ae51e0ceb3d",
+    "run.py": "f5966773018a2e60f16694daca637a24c4c94ef19339ce9a3ddcdb9281d2444b"
+  }
+}

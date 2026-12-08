@@ -1,0 +1,116 @@
+{
+  "model": "tiger",
+  "seed": 42,
+  "epochs": 80,
+  "loaded_checkpoint": "artifacts/tiger.pt",
+  "config": {
+    "hidden": 96,
+    "heads": 4,
+    "layers": 2,
+    "decoder_layers": 1,
+    "dropout": 0.2,
+    "max_history": 128,
+    "train_stride": 64,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.0,
+    "latent_dim": 32,
+    "levels": 2,
+    "entries": 16,
+    "tokenizer_epochs": 100,
+    "beam_size": 40,
+    "threads": 2
+  },
+  "device": "cpu",
+  "python": "3.11.15",
+  "pytorch": "2.7.1",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "thread_settings": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "command": [
+    ".venv/bin/python",
+    "run.py",
+    "--model",
+    "tiger",
+    "--split",
+    "test",
+    "--load-checkpoint",
+    "artifacts/tiger.pt",
+    "--output",
+    "results/tiger_test.json",
+    "--details-output",
+    "results/tiger_test_details.json"
+  ],
+  "catalog_size": 1682,
+  "train_users": 943,
+  "train_events": 98114,
+  "train_nonempty_prefixes": 97171,
+  "query_counts": {
+    "test": 943
+  },
+  "training_seconds": null,
+  "checkpoint_loading_seconds": 0.016269874999125022,
+  "checkpoint_saving_seconds": null,
+  "evaluation_seconds": {
+    "test": 1.5855377080006292
+  },
+  "metrics": {
+    "test": {
+      "Recall@5": 0.06468716861081654,
+      "NDCG@5": 0.03975531459680109,
+      "Recall@10": 0.09968186638388123,
+      "NDCG@10": 0.05073237901887054
+    }
+  },
+  "tokenizer_diagnostics": {
+    "levels": 2,
+    "entries": 16,
+    "used_entries": [
+      16,
+      16
+    ],
+    "catalog_size": 1682,
+    "unique_base_codes": 246,
+    "collision_fraction": 0.9916765755053508,
+    "colliding_items": 1668,
+    "largest_collision_group": 32,
+    "reconstruction_mse": 0.07083243131637573,
+    "quantization_loss": 0.16180795431137085,
+    "seed": 42,
+    "latent_dim": 32,
+    "warmup_epochs": 40,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "warmup_learning_rate": 0.003,
+    "commitment_weight": 0.25
+  },
+  "sha256": {
+    "data/catalog.json": "1643bca5b6277e822100ddbf9950e69ca393559d72888119105a20f398e784ac",
+    "data/train.json": "f6afd71ddceb8df178593db6182aa70cbf93590b784a7e2e986e87cb15594438",
+    "data/test.json": "686819f57944370bf0b287382e502251d98133b141116c1429d1ccce94679c32",
+    "run.py": "e40c93dd4d5158699ad18d0d4d77e3e11d110b133c4f8a1e5be01113e2395a83",
+    "submission.py": "af59f0c2be658050df932920bcbb7a4f8e7509db7639b36df1a2452c11a519e6",
+    "tiger_model.py": "a2c6fcf061d7f2c9e1bc4ffdb85e46fa760e3a1a259e20010160cc69b276a0b2",
+    "tiger_search.py": "d39e3d02f4c5c2c2f16ae75661df827b52f2ae3bb5e66e67e2f1edb8a2b1cbe1",
+    "tiger_tokenizer.py": "e41ee0de73786af7c57f2e64337b09ec9ffdad18f55dff9f3749451239dfd29b",
+    "artifacts/tiger.pt": "27a25ee6774304b5c42d14a86c17dc7a737bbdf17b818ac08286dc2e8087ab38"
+  },
+  "training_summary": {
+    "epochs": 80,
+    "first_epoch": {
+      "epoch": 1,
+      "loss": 2.441350435828116,
+      "examples": 97171,
+      "seconds": 5.11315283300064
+    },
+    "last_epoch": {
+      "epoch": 80,
+      "loss": 1.9761646807152657,
+      "examples": 97171,
+      "seconds": 5.07670537499871
+    }
+  }
+}

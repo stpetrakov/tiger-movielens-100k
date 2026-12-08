@@ -1,0 +1,19 @@
+{
+  "hidden": 96,
+  "heads": 4,
+  "layers": 2,
+  "decoder_layers": 1,
+  "dropout": 0.2,
+  "max_history": 128,
+  "train_stride": 64,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.0,
+  "latent_dim": 32,
+  "levels": 2,
+  "entries": 16,
+  "tokenizer_epochs": 100,
+  "beam_size": 40,
+  "threads": 2
+}

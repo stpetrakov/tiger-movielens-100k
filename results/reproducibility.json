@@ -1,0 +1,10 @@
+{
+  "independent_runs": [
+    "epochs_e40",
+    "extended_e40"
+  ],
+  "transformer_state_bitwise_equal": true,
+  "tokenizer_state_bitwise_equal": true,
+  "semantic_ids_equal": true,
+  "unrounded_val_metrics_equal": true
+}

@@ -1,0 +1,27 @@
+name: CPU tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  synthetic-and-data-contracts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install pinned CPU dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run synthetic and preparation contract tests
+        # No prepare.py download: the real-release check is skipped without data.
+        run: python -m pytest -q

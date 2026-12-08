@@ -1,0 +1,5 @@
+Local verification: Python 3.11.15, PyTorch 2.7.1, CPU
+Command: OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 .venv/bin/python -m pytest -q
+Result: 61 passed, 1 warning in 1.48s
+Warning: optional NumPy package is not installed; no test failed.
+Raw console output is kept locally and is not published.
